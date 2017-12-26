@@ -1,1 +1,1 @@
-Welcome to the translator wiki!
+- [Register NAVER API](https://github.com/sculove/translator/wiki/Register-NAVER-API)
