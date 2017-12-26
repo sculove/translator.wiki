@@ -18,4 +18,4 @@ https://developers.naver.com/apps/#/list 에서 저장된 `Client ID`와 `Client
   "translator.naver.clientSecret": "확인한 Client Secret"
   // ...
 }
-``
+```
