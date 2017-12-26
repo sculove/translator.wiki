@@ -11,7 +11,7 @@ https://developers.naver.com/apps/#/list 에서 저장된 `Client ID`와 `Client
 
 
 ## 3. 설정에서 다음과 같이 확인한 `Client ID`와 `Client Secret`을 설정하고 저장한다.
-```json
+```js
 { 
   // ...
   "translator.naver.clientId": "확인한 Client ID",
